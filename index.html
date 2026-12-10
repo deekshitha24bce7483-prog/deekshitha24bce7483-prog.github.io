@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deekshitha | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #101827;
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #172337;
+        }
+
+        header h2 {
+            color: #64d8cb;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        section {
+            padding: 75px 10%;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #64d8cb;
+        }
+
+        .hero h2 {
+            font-size: 25px;
+            margin: 10px 0;
+        }
+
+        p {
+            color: #c5d0df;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #64d8cb;
+            color: #101827;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            width: fit-content;
+        }
+
+        h2.section-title {
+            color: #64d8cb;
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .skills, .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #1c2b40;
+            padding: 22px;
+            border-radius: 10px;
+            flex: 1 1 220px;
+        }
+
+        .card h3 {
+            color: #64d8cb;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #172337;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Deekshitha.</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p>HELLO, WELCOME TO MY PORTFOLIO</p>
+    <h1>Hi, I'm Deekshitha!</h1>
+    <h2>B.Tech Computer Science Student</h2>
+    <p>I'm interested in programming, web development
+       and exploring new technologies.</p>
+    <a href="#about" class="btn">Explore My Profile</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I'm a B.Tech Computer Science student at VIT-AP.
+        I enjoy learning programming, developing creative
+        ideas and building projects that improve my skills.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills">
+        <div class="card">Python</div>
+        <div class="card">Java</div>
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>CLOSETIQ</h3>
+            <p>A smart wardrobe and outfit planner app concept.</p>
+        </div>
+
+        <div class="card">
+            <h3>Road Damage Detection</h3>
+            <p>A deep learning project using YOLOv11.</p>
+        </div>
+
+        <div class="card">
+            <h3>Attendance Management System</h3>
+            <p>An academic software engineering project.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Let's connect and learn together!</p>
+    <a class="btn"
+       href="https://github.com/deekshitha24bce7483-prog"
+       target="_blank">Visit My GitHub</a>
+</section>
+
+<footer>
+    <p>© 2026 Deekshitha | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
